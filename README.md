@@ -1,4 +1,4 @@
-# 🏭 Manufacturing Operations Analysis
+# Manufacturing Operations Analysis
 
 **Tools:** Python (Pandas, Matplotlib, Seaborn) · SQL (SQLite)  
 **Dataset:** [AI4I 2020 Predictive Maintenance Dataset](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset) — 10.000 records mesin industri  
@@ -6,7 +6,7 @@
 
 ---
 
-## 🎯 Latar Belakang
+## Latar Belakang
 
 Kerusakan mesin yang tidak terduga adalah salah satu masalah paling mahal
 di lingkungan produksi — bukan hanya dari sisi biaya perbaikan,
@@ -19,7 +19,7 @@ yang sering muncul di lapangan menggunakan pendekatan berbasis data.
 
 ---
 
-## ❓ Pertanyaan yang Dijawab
+## Pertanyaan yang Dijawab
 
 1. Tipe mesin mana yang paling sering bermasalah di lapangan?
 2. Dari semua jenis kerusakan yang terjadi, mana yang paling dominan?
@@ -29,7 +29,7 @@ yang sering muncul di lapangan menggunakan pendekatan berbasis data.
 
 ---
 
-## 🗄️ Dataset
+## Dataset
 
 | Kolom | Tipe | Penjelasan |
 |-------|------|------------|
@@ -52,7 +52,7 @@ yang sering muncul di lapangan menggunakan pendekatan berbasis data.
 
 ---
 
-## 📊 Hasil Analisis
+## Hasil Analisis
 
 ### Distribusi Data
 - Total records: **10.000**
@@ -131,7 +131,7 @@ yang sering muncul di lapangan menggunakan pendekatan berbasis data.
 
 ---
 
-## 💡 Rekomendasi
+## Rekomendasi
 
 | Prioritas | Rekomendasi | Dasar Data |
 |-----------|-------------|------------|
@@ -143,7 +143,7 @@ yang sering muncul di lapangan menggunakan pendekatan berbasis data.
 
 ---
 
-## 📁 Struktur Repository
+## Struktur Repository
 
 ```
 manufacturing-operations-analysis/
@@ -162,7 +162,7 @@ manufacturing-operations-analysis/
 
 ---
 
-## 🛠️ Cara Reproduksi
+## Cara Reproduksi
 
 1. Download dataset dari [Kaggle](https://www.kaggle.com/datasets/stephanmatzka/predictive-maintenance-dataset-ai4i-2020)
 2. Upload ke Google Drive di folder `Portfolio/manufacturing-analysis/`
@@ -171,7 +171,7 @@ manufacturing-operations-analysis/
 
 ---
 
-## 💼 Skills yang Didemonstrasikan
+## Skills yang Didemonstrasikan
 
 - SQL (SQLite via Python) untuk eksplorasi dan agregasi data
 - Python — Pandas untuk data manipulation
