@@ -9,7 +9,7 @@
 ## Latar Belakang
 
 Kerusakan mesin yang tidak terduga adalah salah satu masalah paling mahal
-di lingkungan produksi — bukan hanya dari sisi biaya perbaikan,
+di lingkungan produksi bukan hanya dari sisi biaya perbaikan,
 tapi juga dari sisi downtime yang menghentikan seluruh lini produksi.
 
 Sebagai seseorang yang pernah langsung mengelola operasional produksi,
